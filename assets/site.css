@@ -125,16 +125,17 @@ h2, .page-top h1 { font-size: clamp(1.75rem, 4.5vw, 3rem); }
 .pair { position: relative; display: grid; gap: 16px; }
 .pair figure { margin: 0; max-width: 420px; }
 .pair figcaption { color: var(--muted); font-size: .95rem; margin-top: 8px; }
-.arrow { justify-self: start; display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--red); border-radius: 50%; background: var(--bg); color: var(--text); font: 600 1.4rem/1 var(--font-head); rotate: 90deg; }
+.arrow { justify-self: start; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--red); border-radius: 50%; color: var(--text); rotate: 90deg; }
+.arrow svg { display: block; }
 .flow { list-style: none; margin: 0; padding: 0; counter-reset: st; display: grid; gap: 24px; align-content: start; }
 .flow li { counter-increment: st; padding-left: 64px; position: relative; }
 .flow li::before { content: "0" counter(st); position: absolute; left: 0; top: -4px; color: var(--red); font: 600 2.2rem/1 var(--font-head); }
 .flow b { display: block; font: 600 1.3rem/1.2 var(--font-head); margin-bottom: 4px; }
 .flow-note { margin: 24px 0 0; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); max-width: 32ch; }
 @media (min-width: 700px) {
-  .pair { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .pair { grid-template-columns: 1fr auto 1fr; gap: 16px; }
   .pair figure { max-width: none; }
-  .arrow { position: absolute; left: 50%; top: 45%; translate: -50% -50%; rotate: none; }
+  .arrow { align-self: center; margin-bottom: 32px; rotate: none; } /* отступ = высота подписи, чтобы стрелка была по центру фото */
 }
 @media (min-width: 900px) { .process-grid { grid-template-columns: 1fr 280px; gap: 56px; align-items: center; } }
 /* Просмотр фото */

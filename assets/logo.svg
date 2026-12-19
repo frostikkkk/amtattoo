@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 136 420 330" role="img" aria-label="AMtattoo">
+  <!-- Монограмма AM перерисована по аватарке канала (координаты в масштабе 640×640) -->
+  <defs>
+    <linearGradient id="am-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c0281d"/>
+      <stop offset="1" stop-color="#6c130d"/>
+    </linearGradient>
+  </defs>
+  <g id="am" fill="url(#am-red)">
+    <!-- тонкая левая ножка A -->
+    <path d="M221 147 L224 148 L122 397 L118 397 Z"/>
+    <!-- толстая правая ножка A -->
+    <path d="M219 147 L252 147 L349 397 L307 397 Z"/>
+    <!-- первая диагональ M -->
+    <path d="M274 147 L316 147 L414 397 L372 397 Z"/>
+    <!-- тонкая вторая диагональ M -->
+    <path d="M482 147 L486 148 L387 318 L383 312 Z"/>
+    <!-- правая стойка M -->
+    <path d="M478 147 L501 147 L501 397 L469 397 L469 166 Z"/>
+    <!-- изогнутая перекладина-лезвие -->
+    <path d="M106 304 C112 284 140 268 180 268 C225 269 262 300 300 372 C282 340 262 314 240 305 C205 294 150 296 106 304 Z"/>
+  </g>
+  <text x="334" y="458" text-anchor="middle" fill="#cfcfcf" font-family="Manrope, Arial, sans-serif" font-size="48" font-weight="400" letter-spacing="16">TATTOO</text>
+</svg>

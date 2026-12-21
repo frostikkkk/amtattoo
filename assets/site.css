@@ -42,7 +42,8 @@ h2, .page-top h1 { font-size: clamp(1.75rem, 4.5vw, 3rem); }
 .logo img { width: 48px; height: auto; display: block; }
 /* на телефоне меню в одну строку, лишнее прокручивается вбок */
 .nav { display: flex; gap: 12px; overflow-x: auto; scrollbar-width: none; white-space: nowrap; min-width: 0; }
-@media (max-width: 400px) { .nav a[href="#path"] { display: none; } }
+@media (max-width: 440px) { .nav a[href$="#path"] { display: none; } }
+@media (max-width: 389px) { .nav { gap: 5px; } }
 @media (max-width: 359px) { .nav { mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 16px; } }
 .nav::-webkit-scrollbar { display: none; }
 .nav { padding: 4px; } /* место под рамку фокуса: overflow-x её иначе обрежет */
